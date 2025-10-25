@@ -1,0 +1,96 @@
+<html>
+<head>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: lavender;
+        display: flex;
+    }
+
+    .container {
+        max-width: 400px;
+        margin: auto;
+        background: white;
+        padding: 50px;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px gray;
+    }
+
+    h2 {
+        text-align: center;
+        margin-bottom: 20px;
+        font-size: 35px;
+    }
+
+    label {
+        font-weight: bold;
+        display: block;
+        margin: 10px 0 5px;
+        color: darkslategray;
+    }
+
+    input {
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 15px;
+        border: 1px solid gray;
+        border-radius: 5px;
+    }
+
+.buttona {
+    width: 200px;          
+    padding: 12px;
+    background: royalblue;
+    color: white;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    text-decoration: none;
+    display: block;        
+    text-align: center;
+    margin: 20px auto 0;   
+}
+
+
+    .buttona:hover {
+        background: dodgerblue;
+    }
+
+    a {
+        color: blue;
+        text-decoration: none;
+        display: block;
+        text-align: center;
+        margin-top: 10px;
+    }
+    
+    .lower {
+        text-align: center;
+        margin-top: 20px;
+    }
+
+</style>
+</head>
+<body>
+    <div class="container">
+        <h2>Create an Account</h2>
+
+        <form>
+            <label>Username</label>
+            <input type="text" name="username">
+
+            <label>Email</label>
+            <input type="email" name="email">
+
+            <label>Birthday</label>
+            <input type="date" name="birthday">
+            
+            <label>Password</label>
+            <input type="password" name="password">
+
+            <a href="exercise1.html" class="buttona">Sign Up</a>
+        </form>
+    <p class="lower">Already have an account?</p>
+    <a href="#">Login here</a>
+</body>
+</html>

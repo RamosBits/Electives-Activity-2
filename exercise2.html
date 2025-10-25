@@ -1,0 +1,73 @@
+<html>
+
+<head>
+    <title>My Portfolio</title>
+</head>
+
+<body>
+    <h1>Welcome to My Portfolio</h1>
+
+    <nav>
+        <a href="#project1">Project 1</a> 
+        <a href="#project2">Project 2</a> 
+        <a href="#project3">Project 3</a>
+    </nav>
+
+    <h2>My Projects</h2>
+
+    <div id="project1" class="project">
+        <h3>Project 1</h3>
+        <p>Diri akong churva churva javascript</p>
+    </div>
+
+    <div id="project2" class="project">
+        <h3>Project 2</h3>
+        <img src="sc.png" width="300">
+    </div>
+
+    <div id="project3" class="project">
+        <h3>Project 3</h3>
+        <p>Another project description</p>
+    </div>
+
+    <footer>
+        <p>© 2025 My Portfolio</p>
+    </footer>
+</body>
+
+</html>
+
+<style>
+    body {
+        margin: 20px;
+    }
+
+    a {
+        text-decoration: none;
+        color: blue;
+    }
+
+    .project {
+        display: none;
+        border: 1px solid orange;
+        background-color: lightyellow;
+        padding: 10px;
+        margin-bottom: 15px;
+    }
+
+    .project:target {
+        display: block;
+    }
+
+    footer {
+        text-align: center;
+        margin-top: 650px;
+        font-size: 14px;
+    }
+
+    img {
+        align-items: center;
+        height: 500px;
+        width: 700px;
+    }
+</style>
